@@ -1,0 +1,12 @@
+apiVersion: kustomize.toolkit.fluxcd.io/v1
+kind: Kustomization
+metadata:
+  name: project702-shared
+  namespace: flux-system
+spec:
+  interval: 5m
+  path: ./platform-shared/cluster-workflow-templates/argo
+  prune: false
+  sourceRef:
+    kind: GitRepository
+    name: sample-gitops

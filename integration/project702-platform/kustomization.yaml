@@ -1,0 +1,16 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - project-types-default.yaml
+  - deployment-pipelines-standard.yaml
+  - component-types-message-broker.yaml
+  - component-types-service.yaml
+  - component-types-database.yaml
+  - component-types-webapp.yaml
+  - traits-persistent-volume.yaml
+  - traits-api-management.yaml
+  - traits-observability-alert-rule.yaml
+  - workflows-bulk-gitops-release.yaml
+  - workflows-react-gitops-release.yaml
+  - workflows-docker-with-gitops-release.yaml
+  - workflows-google-cloud-buildpacks-gitops-release.yaml

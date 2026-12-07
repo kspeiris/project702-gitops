@@ -423,8 +423,8 @@ spec:
           - name: container-image
           - name: descriptor-content
       container:
-        image: ghcr.io/openchoreo/openchoreo-cli:latest-dev
-        imagePullPolicy: Always
+        image: project702/openchoreo-cli:local-20261201
+        imagePullPolicy: Never
         command: [sh, -c]
         args:
           - |-
@@ -575,8 +575,14 @@ spec:
             echo "===== Step 3: Creating Pull Request ====="
             # Install GitHub CLI
             apk add --no-cache curl
-            curl -fsSL https://github.com/cli/cli/releases/download/v2.86.0/gh_2.86.0_linux_amd64.tar.gz | tar -xz
-            mv gh_2.86.0_linux_amd64/bin/gh /usr/local/bin/
+            case "$(uname -m)" in
+              aarch64|arm64) GH_ARCH=arm64 ;;
+              x86_64|amd64) GH_ARCH=amd64 ;;
+              *) echo "Unsupported architecture: $(uname -m)" >&2; exit 1 ;;
+            esac
+            GH_DIR="gh_2.86.0_linux_${GH_ARCH}"
+            curl -fsSL "https://github.com/cli/cli/releases/download/v2.86.0/${GH_DIR}.tar.gz" | tar -xz
+            mv "${GH_DIR}/bin/gh" /usr/local/bin/
 
             export GH_TOKEN=$GIT_TOKEN
 

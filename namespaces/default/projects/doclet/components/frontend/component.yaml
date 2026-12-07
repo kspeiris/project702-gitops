@@ -10,7 +10,7 @@ spec:
   componentType:
     name: deployment/web-application
     kind: ComponentType
-  autoBuild: true
+  autoBuild: false
 
   workflow:
     name: docker-gitops-release

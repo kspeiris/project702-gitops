@@ -5,6 +5,8 @@ metadata:
   namespace: flux-system
 spec:
   interval: 1m
-  url: https://github.com/openchoreo/sample-gitops
+  url: https://github.com/kspeiris/project702-gitops
+  secretRef:
+    name: project702-gitops-readonly
   ref:
     branch: main
