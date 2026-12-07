@@ -80,6 +80,7 @@ spec:
           maxDuration: "30s"
       container:
         image: alpine/git
+        imagePullPolicy: IfNotPresent
         command: [sh, -c]
         args:
           - |-
@@ -231,6 +232,7 @@ spec:
     - name: extract-descriptor
       container:
         image: alpine:latest
+        imagePullPolicy: IfNotPresent
         command: [sh, -c]
         args:
           - |-
@@ -267,6 +269,7 @@ spec:
     - name: clone-gitops
       container:
         image: alpine/git
+        imagePullPolicy: IfNotPresent
         command: [sh, -c]
         args:
           - |-
@@ -296,6 +299,7 @@ spec:
     - name: create-feature-branch
       container:
         image: alpine/git
+        imagePullPolicy: IfNotPresent
         command: [sh, -c]
         args:
           - |-
@@ -426,6 +430,7 @@ spec:
           - name: container-image
       container:
         image: alpine/git
+        imagePullPolicy: IfNotPresent
         command: [sh, -c]
         args:
           - |-
