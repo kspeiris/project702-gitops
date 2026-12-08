@@ -9,3 +9,18 @@ spec:
     componentName: collab-svc
     projectName: doclet
   releaseName: collab-svc-5e379133
+  componentTypeEnvironmentConfigs:
+    imagePullPolicy: IfNotPresent
+    replicas: 1
+    resources:
+      limits:
+        cpu: 150m
+        memory: 256Mi
+      requests:
+        cpu: 100m
+        memory: 256Mi
+  traitEnvironmentConfigs: {}
+  workloadOverrides:
+    container:
+      env: []
+      files: []
