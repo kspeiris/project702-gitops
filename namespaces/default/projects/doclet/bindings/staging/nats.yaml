@@ -1,0 +1,14 @@
+apiVersion: openchoreo.dev/v1alpha1
+kind: ResourceReleaseBinding
+metadata:
+  name: doclet-nats-staging
+  namespace: default
+spec:
+  owner:
+    projectName: doclet
+    resourceName: doclet-nats
+  environment: staging
+  resourceRelease: doclet-nats-844b9c778f
+  retainPolicy: Delete
+  resourceTypeEnvironmentConfigs:
+    adminEnabled: false
