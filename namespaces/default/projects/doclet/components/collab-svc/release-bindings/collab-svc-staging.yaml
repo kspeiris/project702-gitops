@@ -13,3 +13,9 @@ spec:
     resources:
       limits:
         cpu: 150m
+        memory: 256Mi
+      requests:
+        cpu: 100m
+        memory: 256Mi
+    imagePullPolicy: IfNotPresent
+    replicas: 6
