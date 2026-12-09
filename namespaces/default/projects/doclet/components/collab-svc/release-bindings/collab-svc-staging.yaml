@@ -9,3 +9,7 @@ spec:
     componentName: collab-svc
     projectName: doclet
   releaseName: collab-svc-5e379133
+  componentTypeEnvironmentConfigs:
+    resources:
+      limits:
+        cpu: 150m
