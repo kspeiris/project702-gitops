@@ -9,3 +9,5 @@ spec:
     componentName: document-svc
     projectName: doclet
   releaseName: document-svc-5e379133
+  componentTypeEnvironmentConfigs:
+    replicas: 5
