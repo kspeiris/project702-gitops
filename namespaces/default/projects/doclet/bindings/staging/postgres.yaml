@@ -1,0 +1,14 @@
+apiVersion: openchoreo.dev/v1alpha1
+kind: ResourceReleaseBinding
+metadata:
+  name: doclet-postgres-staging
+  namespace: default
+spec:
+  owner:
+    projectName: doclet
+    resourceName: doclet-postgres
+  environment: staging
+  resourceRelease: doclet-postgres-78d95c5fcb
+  retainPolicy: Delete
+  resourceTypeEnvironmentConfigs:
+    adminEnabled: false
