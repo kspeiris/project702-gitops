@@ -10,7 +10,7 @@ spec:
     projectName: doclet
   releaseName: document-svc-5e379133
   componentTypeEnvironmentConfigs:
-    replicas: 2
+    replicas: 1
     imagePullPolicy: IfNotPresent
     resources:
       limits:
