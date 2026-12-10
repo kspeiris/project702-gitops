@@ -18,4 +18,4 @@ spec:
         cpu: 100m
         memory: 256Mi
     imagePullPolicy: IfNotPresent
-    replicas: 6
+    replicas: 2
