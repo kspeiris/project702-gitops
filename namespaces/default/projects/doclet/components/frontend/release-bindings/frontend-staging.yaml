@@ -10,4 +10,11 @@ spec:
     projectName: doclet
   releaseName: frontend-5e379133
   componentTypeEnvironmentConfigs:
-    replicas: 2
+    replicas: 1
+    resources:
+      limits:
+        cpu: 100m
+        memory: 256Mi
+      requests:
+        cpu: 100m
+        memory: 256Mi
