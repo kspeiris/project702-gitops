@@ -9,3 +9,5 @@ spec:
     componentName: frontend
     projectName: doclet
   releaseName: frontend-5e379133
+  componentTypeEnvironmentConfigs:
+    replicas: 2
